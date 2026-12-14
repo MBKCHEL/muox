@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>muox / projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <a class="brand-name" href="./">muox</a>
+        <span class="brand-sep">/</span>
+        <span class="brand-sub">project bundles</span>
+      </div>
+      <p class="tagline">git bundles for my projects. take what you need.</p>
+    </header>
+
+    <main>
+      <section class="block">
+        <h2>Bundles</h2>
+        <p class="muted">
+          Each file is a <a href="https://git-scm.com/docs/git-bundle">git bundle</a>.
+          Download it and clone locally:
+        </p>
+        <pre class="code"><code># normal bundle
+git clone project.bundle project
+
+# mirror bundle
+git clone --mirror project-mirror.bundle project.git</code></pre>
+
+        <div class="table-wrap">
+          <table class="bundles">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Kind</th>
+                <th>Size</th>
+                <th>Updated</th>
+                <th>SHA-256</th>
+              </tr>
+            </thead>
+            <tbody id="bundle-list">
+              <!-- BUNDLE_ROWS -->
+              <tr>
+                <td class="name"><a href="SysPrint-4.8.5-mirror.bundle" download>SysPrint-4.8.5-mirror.bundle</a></td>
+                <td class="kind">mirror</td>
+                <td class="size">508K</td>
+                <td class="date">2026-12-14 18:04 UTC</td>
+                <td class="hash">162e5f0683223e8dcb23cd89c8744a53440e93b72da2f5b6a91b73edde87afa1</td>
+              </tr>
+              <tr>
+                <td class="name"><a href="SysPrint-4.8.5.bundle" download>SysPrint-4.8.5.bundle</a></td>
+                <td class="kind">bundle</td>
+                <td class="size">416K</td>
+                <td class="date">2026-12-14 17:56 UTC</td>
+                <td class="hash">f72f58f83de754ba0116a8bd1c0d1d16f2e17cea286d7e72caf25a6e46240f63</td>
+              </tr>
+              <!-- /BUNDLE_ROWS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Notes</h2>
+        <ul class="notes">
+          <li>Bundles are stored in the root of this site.</li>
+          <li>Verify the checksum after download if it matters to you.</li>
+          <li>A bundle contains the repository history; it is not a live remote.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>plain files, plain html.</span>
+      <span class="right">generated for humans</span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,222 @@
+/* Plain, kernel.org-adjacent: readable, dense, no fuss. */
+:root {
+  --bg: #f6f6f3;
+  --paper: #fbfbf8;
+  --ink: #1f1f1a;
+  --muted: #5a5a52;
+  --line: #d6d6cc;
+  --link: #0645ad;
+  --link-visited: #5a3696;
+  --code-bg: #efefea;
+  --accent: #2f4f2f;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 15px;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: "DejaVu Sans", "Bitstream Vera Sans", "Liberation Sans", Arial, sans-serif;
+  line-height: 1.45;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+}
+a:visited {
+  color: var(--link-visited);
+}
+a:hover {
+  text-decoration: none;
+}
+
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+
+.site-header {
+  border-bottom: 2px solid #8a8a7a;
+  padding-bottom: 14px;
+  margin-bottom: 22px;
+}
+
+.brand {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #1a1a16;
+}
+.brand-name {
+  color: #1a1a16;
+  text-decoration: none;
+}
+.brand-name:hover {
+  text-decoration: underline;
+}
+.brand-sep {
+  color: #77776d;
+  margin: 0 0.25em;
+  font-weight: 400;
+}
+.brand-sub {
+  color: #3f3f38;
+  font-weight: 400;
+}
+
+.tagline {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.block {
+  margin-bottom: 28px;
+}
+
+h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--line);
+  color: #2a2a24;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+.muted {
+  color: var(--muted);
+}
+.small {
+  font-size: 0.86rem;
+  margin-top: 10px;
+}
+
+.code {
+  margin: 10px 0 16px;
+  padding: 10px 12px;
+  background: var(--code-bg);
+  border: 1px solid #d8d8cf;
+  border-left: 4px solid #9a9a88;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+code, pre {
+  font-family: "DejaVu Sans Mono", "Bitstream Vera Sans Mono", "Liberation Mono", Consolas, "Courier New", monospace;
+}
+
+p code, li code {
+  background: var(--code-bg);
+  padding: 1px 4px;
+  border: 1px solid #e0e0d8;
+  font-size: 0.92em;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid #cfcfc4;
+  background: var(--paper);
+}
+
+table.bundles {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+  min-width: 640px;
+}
+
+table.bundles th,
+table.bundles td {
+  padding: 7px 10px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #ddddD3;
+}
+
+table.bundles th {
+  background: #e9e9e2;
+  color: #2c2c26;
+  font-weight: 700;
+  border-bottom: 1px solid #babab0;
+  white-space: nowrap;
+}
+
+table.bundles tbody tr:hover {
+  background: #f2f2ec;
+}
+
+table.bundles td.name a {
+  font-weight: 600;
+  word-break: break-all;
+}
+
+table.bundles td.size,
+table.bundles td.date {
+  white-space: nowrap;
+  color: #3a3a34;
+  font-variant-numeric: tabular-nums;
+}
+
+table.bundles td.hash {
+  font-family: "DejaVu Sans Mono", "Bitstream Vera Sans Mono", "Liberation Mono", Consolas, monospace;
+  font-size: 0.82rem;
+  color: #4a4a42;
+  word-break: break-all;
+}
+
+table.bundles tr.empty td {
+  color: var(--muted);
+  font-style: italic;
+  padding: 14px 10px;
+}
+
+.notes {
+  margin: 0;
+  padding-left: 20px;
+  color: #33332d;
+}
+.notes li {
+  margin: 4px 0;
+}
+
+.site-footer {
+  margin-top: 28px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.84rem;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 16px 14px 28px;
+  }
+  .brand {
+    font-size: 1.4rem;
+  }
+  table.bundles {
+    font-size: 0.88rem;
+  }
+}
